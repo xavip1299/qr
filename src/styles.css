@@ -1,0 +1,49 @@
+:root{--brand:#2563eb;--brand2:#a855f7;}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#111;background:
+  radial-gradient(1200px 600px at 20% -10%, #e6f0ff 0%, transparent 50%),
+  radial-gradient(900px 500px at 120% 10%, #ffe7f5 0%, transparent 40%);
+}
+a{text-decoration:none;color:#333}
+.container{max-width:1100px;margin:0 auto;padding:24px 18px}
+
+.app-header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:rgba(255,255,255,.72);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
+.app-header h1{margin:0;font-size:20px;font-weight:800}
+.app-header nav a{margin-left:12px}
+.btn-pro{background:#000;color:#fff;padding:6px 12px;border-radius:999px}
+
+.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+
+.lead{margin:0 0 10px;color:#333}
+
+.segmented{display:inline-flex;gap:6px;margin:10px 0 12px}
+.seg{border:1px solid #ddd;border-radius:999px;padding:8px 12px;background:#fff;cursor:pointer}
+.seg.active{background:#000;color:#fff;border-color:#000}
+
+.card{background:rgba(255,255,255,.78);border:1px solid #e6e6e6;border-radius:16px;padding:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.field input,.field select{border:1px solid #ddd;border-radius:12px;padding:10px;font-size:14px;background:#fff}
+
+.actions{display:flex;gap:10px;margin:12px 0}
+.btn{border:1px solid #ddd;background:#fff;border-radius:12px;padding:10px 14px;cursor:pointer}
+.btn:hover{background:#f7f7f7}
+.btn.primary{background:#000;color:#fff;border-color:#000}
+
+.preview{display:grid;place-items:center;min-height:520px}
+.preview canvas{max-width:100%;height:auto}
+
+.tips{margin:0;padding-left:18px}
+.tips li{margin:6px 0}
+
+.footer{border-top:1px solid rgba(0,0,0,.08);display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 18px;color:#666}
+.footer-links a{margin-left:10px}
+
+/* Espaços de anúncio: margens consistentes */
+.adwrap{max-width:1100px;margin:16px auto;padding:0 18px}
+
+/* Scrollbar (WebKit) */
+::-webkit-scrollbar{height:10px;width:10px}
+::-webkit-scrollbar-thumb{background:rgba(0,0,0,.15);border-radius:999px;border:2px solid transparent;background-clip:padding-box}
